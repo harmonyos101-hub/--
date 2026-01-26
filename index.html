@@ -1,0 +1,264 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>书院学记 | 高校学习博客系统</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-content">
+      <div class="logo">
+        <span>书院学记</span>
+        <small>Campus Learning Blog</small>
+      </div>
+      <button class="nav-toggle" aria-expanded="false" aria-controls="primary-nav">
+        ☰
+      </button>
+      <nav id="primary-nav" class="primary-nav">
+        <a href="#features">系统亮点</a>
+        <a href="#blog">学习博客</a>
+        <a href="#resources">资源库</a>
+        <a href="#events">活动日历</a>
+        <a href="#community">学习社区</a>
+      </nav>
+      <div class="header-actions">
+        <button class="ghost-btn">注册</button>
+        <button class="primary-btn">登录</button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="container hero-grid">
+        <div class="hero-text">
+          <p class="eyebrow">高校学习博客系统</p>
+          <h1>让学习有迹可循，让成长有据可依</h1>
+          <p class="lead">
+            书院学记为高校学生打造一体化学习博客平台：写作、归档、知识共享、导师点评与学习提醒，一站式管理你的大学学习旅程。
+          </p>
+          <div class="hero-actions">
+            <button class="primary-btn">创建第一篇学习日志</button>
+            <button class="secondary-btn">查看示例空间</button>
+          </div>
+          <div class="hero-stats">
+            <div>
+              <strong>12,480</strong>
+              <span>学习笔记</span>
+            </div>
+            <div>
+              <strong>328</strong>
+              <span>导师在线</span>
+            </div>
+            <div>
+              <strong>96%</strong>
+              <span>学习目标达成率</span>
+            </div>
+          </div>
+        </div>
+        <div class="hero-card">
+          <div class="card-header">
+            <h3>本周学习概览</h3>
+            <span class="pill">第 12 周</span>
+          </div>
+          <ul>
+            <li>
+              <span>课程复盘</span>
+              <strong>3 篇</strong>
+            </li>
+            <li>
+              <span>阅读打卡</span>
+              <strong>5 天</strong>
+            </li>
+            <li>
+              <span>项目进度</span>
+              <strong>78%</strong>
+            </li>
+          </ul>
+          <div class="progress">
+            <div class="progress-bar" style="width: 78%;"></div>
+          </div>
+          <button class="primary-btn full">查看学习仪表盘</button>
+        </div>
+      </div>
+    </section>
+
+    <section id="features" class="features">
+      <div class="container">
+        <div class="section-heading">
+          <h2>从写到学的全流程支持</h2>
+          <p>专为高校场景设计的功能，让学习博客真正成为成长档案。</p>
+        </div>
+        <div class="feature-grid">
+          <article>
+            <h3>学习日志模板</h3>
+            <p>课程复盘、实验报告、论文读书笔记一键套用，快速形成结构化笔记。</p>
+          </article>
+          <article>
+            <h3>导师点评闭环</h3>
+            <p>导师可直接在日志下给出建议，形成反馈闭环并跟踪改进。</p>
+          </article>
+          <article>
+            <h3>成果归档与展示</h3>
+            <p>自动生成学习档案，支持评优展示、创新项目申报与简历导出。</p>
+          </article>
+          <article>
+            <h3>学习提醒与目标</h3>
+            <p>结合日历与任务看板，提醒阅读、作业、答辩等关键节点。</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="blog" class="blog-section">
+      <div class="container">
+        <div class="section-heading">
+          <h2>学习博客精选</h2>
+          <p>浏览热门笔记，查找志同道合的学习伙伴。</p>
+        </div>
+        <div class="blog-controls">
+          <input id="search" type="search" placeholder="搜索课程、标签或作者" />
+          <div class="tags" role="tablist">
+            <button class="tag active" data-tag="全部">全部</button>
+            <button class="tag" data-tag="课程复盘">课程复盘</button>
+            <button class="tag" data-tag="科研实践">科研实践</button>
+            <button class="tag" data-tag="竞赛项目">竞赛项目</button>
+            <button class="tag" data-tag="学术阅读">学术阅读</button>
+          </div>
+        </div>
+        <div id="posts" class="post-grid"></div>
+      </div>
+    </section>
+
+    <section id="resources" class="resources">
+      <div class="container">
+        <div class="section-heading">
+          <h2>学习资源库</h2>
+          <p>集中管理课程资料与工具，帮助团队共创优质学习包。</p>
+        </div>
+        <div class="resource-grid">
+          <div class="resource-card">
+            <h3>课程资料库</h3>
+            <p>自动归档课件、习题与复习资料，支持按课程、学期筛选。</p>
+            <button class="secondary-btn">进入资料库</button>
+          </div>
+          <div class="resource-card">
+            <h3>学习工具箱</h3>
+            <p>集成文献管理、LaTeX 模板与实验记录，提升科研效率。</p>
+            <button class="secondary-btn">打开工具箱</button>
+          </div>
+          <div class="resource-card">
+            <h3>团队共学空间</h3>
+            <p>组建学习小组，共享阅读清单与项目进度。</p>
+            <button class="secondary-btn">创建学习小组</button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="events" class="events">
+      <div class="container">
+        <div class="section-heading">
+          <h2>活动与日历提醒</h2>
+          <p>掌握论文节点、竞赛报名与校内讲座信息。</p>
+        </div>
+        <div class="event-list">
+          <article>
+            <div>
+              <h3>学术写作工作坊</h3>
+              <p>写作结构与引用规范实战训练，适合大三及以上学生。</p>
+            </div>
+            <span class="pill">周三 19:00</span>
+          </article>
+          <article>
+            <div>
+              <h3>挑战杯选题公开课</h3>
+              <p>解析往届优秀项目，指导团队选题与方案设计。</p>
+            </div>
+            <span class="pill">周五 15:30</span>
+          </article>
+          <article>
+            <div>
+              <h3>导师面对面</h3>
+              <p>预约导师一对一反馈，完善个人学习计划。</p>
+            </div>
+            <span class="pill">每日预约</span>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="community" class="community">
+      <div class="container community-grid">
+        <div>
+          <div class="section-heading left">
+            <h2>学习社区与你同行</h2>
+            <p>关注学长学姐、导师与同专业伙伴，构建自己的学习圈。</p>
+          </div>
+          <ul class="community-points">
+            <li>学习路径图谱：可视化成长路线。</li>
+            <li>互评机制：同伴互评与勋章激励。</li>
+            <li>成果展示墙：毕业季作品集在线呈现。</li>
+          </ul>
+        </div>
+        <form class="subscribe" aria-label="订阅学习简报">
+          <h3>订阅学习简报</h3>
+          <p>获取每周精选学习日志与校园活动提醒。</p>
+          <label>
+            邮箱地址
+            <input type="email" placeholder="you@university.edu" required />
+          </label>
+          <label>
+            学习方向
+            <select>
+              <option>计算机科学</option>
+              <option>经济管理</option>
+              <option>人文与社会科学</option>
+              <option>工程与设计</option>
+            </select>
+          </label>
+          <button class="primary-btn" type="submit">订阅</button>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div>
+        <h3>书院学记</h3>
+        <p>高校学习成长记录平台，帮助学生与导师共建知识网络。</p>
+      </div>
+      <div>
+        <h4>产品</h4>
+        <a href="#">产品介绍</a>
+        <a href="#">价格方案</a>
+        <a href="#">API 文档</a>
+      </div>
+      <div>
+        <h4>支持</h4>
+        <a href="#">帮助中心</a>
+        <a href="#">导师入驻</a>
+        <a href="#">数据安全</a>
+      </div>
+      <div>
+        <h4>联系我们</h4>
+        <p>contact@academy.blog</p>
+        <p>广州大学城 · 学习创新中心</p>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2024 书院学记. All rights reserved.</span>
+      <div class="socials">
+        <a href="#">微博</a>
+        <a href="#">微信</a>
+        <a href="#">知乎</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
